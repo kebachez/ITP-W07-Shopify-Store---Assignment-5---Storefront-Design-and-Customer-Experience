@@ -1,0 +1,167 @@
+---
+title: "ITP-W07-Shopify Store - Assignment 5"
+subtitle: "Storefront Design and Customer Experience"
+author: "Kevin Bachez"
+date: today
+format:
+  html:
+    theme: cosmo
+    toc: true
+    embed-resources: true
+---
+
+# Assignment 5: Storefront Design and Customer Experience
+
+## Introduction
+
+The purpose of this assignment was to improve the design and customer experience of my Shopify storefront. I focused on making the store easier to navigate, improving product presentation, organizing products into clear collections, and creating a smoother path from product discovery to purchase. My practice storefront is based on the CPP Farm Store and demonstrates how a more organized online store can help customers understand available products and shop more easily.
+
+# 1. Homepage Improvement Evidence
+
+I improved the homepage to make product discovery easier and to give customers a clear starting point when they enter the store. The homepage includes a large banner with the message **“Browse our latest products”** and a **Shop All** call-to-action button. This encourages customers to continue shopping instead of having to search for products on their own.
+
+The homepage also displays featured products directly below the banner. Showing products immediately helps customers understand what the store sells and gives them quick access to popular or highlighted items.
+
+The navigation menu includes:
+
+- Home
+- Products
+- Fresh Produce
+- Specialty Foods & Pantry
+- Gifts & CPP Merchandise
+- Contact
+
+This organization makes it easier for customers to move between important areas of the store.
+
+![Improved Shopify Homepage](Images/homepage.png)
+
+The improved homepage creates a clearer and more customer-friendly experience because it combines visual product discovery, navigation, and a strong call to action in one place.
+
+# 2. Product Page Improvement Evidence
+
+I improved the product pages so customers can quickly understand what each item is, how much it costs, and how to purchase it. Each product page includes a large product image, product title, price, product description, quantity selector, Add to Cart button, and Buy It Now button.
+
+## Organic Hass Avocados
+
+The Organic Hass Avocados product page clearly presents the product and important purchasing information. The product is listed at **$7.99** and includes a short description explaining that the avocados can be used for toast, salads, sandwiches, and homemade guacamole.
+
+The page also provides both an **Add to Cart** option and a **Buy It Now** option, which gives customers flexibility in how they complete their purchase.
+
+![Organic Hass Avocados Product Page](Images/productpage1.png)
+
+This product page improves the customer experience because the most important information is visible without requiring customers to search through multiple sections.
+
+## Farm Fresh Oranges
+
+The Farm Fresh Oranges product page follows the same layout and design as the avocado product page. The oranges are listed at **$5.99** and include a short description explaining that they are fresh, juicy, refreshing, and suitable for snacks or homemade juice.
+
+The page also includes quantity controls, Add to Cart, and Buy It Now options.
+
+![Farm Fresh Oranges Product Page](Images/productpage2.png)
+
+Using a consistent design across multiple product pages makes the store easier to understand and gives customers a more professional shopping experience.
+
+# 3. Collection Page Improvement Evidence
+
+I organized products into collections so customers can browse related products together instead of searching for individual products one at a time.
+
+## Fresh Produce Collection
+
+The Fresh Produce collection contains products such as vegetables, organic Hass avocados, oranges, and strawberries.
+
+The collection page includes a short description explaining that customers can browse fresh fruits, vegetables, and seasonal produce available from the CPP Farm Store.
+
+Customers can also use filters and sorting options such as:
+
+- Availability
+- Price
+- Sort
+
+These features make it easier for customers to narrow down products and find what they are looking for.
+
+![Fresh Produce Collection](Images/collectionpage.png)
+
+The Fresh Produce collection improves product discovery by placing similar items together in one organized section.
+
+## Specialty Foods & Pantry Collection
+
+I also created a Specialty Foods & Pantry collection that includes items such as:
+
+- Local Honey Jar
+- Fresh Baked Apple Pie
+- Farm Store Salsa
+- CPP Trail Mix
+
+The page includes a description explaining that customers can discover specialty foods, baked goods, pantry favorites, and local products.
+
+![Specialty Foods and Pantry Collection](images/specialty-foods.png)
+
+This collection helps customers understand the different product categories offered by the CPP Farm Store and makes it easier to browse products based on their interests.
+
+# 4. Customer Experience Improvements
+
+I made several customer experience improvements to make the Shopify storefront more organized, informative, and easier to use.
+
+## Improvement 1: Improved Navigation
+
+One major improvement was organizing the navigation menu into clear categories. Instead of placing every product in one general area, customers can select Fresh Produce, Specialty Foods & Pantry, or Gifts & CPP Merchandise.
+
+This reduces the amount of searching customers need to do and allows them to move directly to the category they are interested in.
+
+## Improvement 2: Clearer Product Information
+
+I improved the product pages by making sure customers can easily see important information such as:
+
+- Product name
+- Product image
+- Price
+- Product description
+- Quantity
+- Add to Cart
+- Buy It Now
+
+Clear product information helps customers feel more confident about what they are purchasing and reduces confusion.
+
+## Improvement 3: Improved Homepage Product Discovery
+
+The homepage now encourages customers to explore the store through the **“Browse our latest products”** banner and **Shop All** button.
+
+Featured products are also displayed directly on the homepage. This allows customers to begin discovering products immediately after entering the website.
+
+## Improvement 4: Organized Product Collections
+
+Products were grouped into relevant collections such as Fresh Produce and Specialty Foods & Pantry.
+
+Organized collections make the website easier to browse because customers can compare related products without moving between unrelated sections.
+
+## Improvement 5: Consistent Storefront Design
+
+The product pages use a consistent layout with similar image placement, pricing information, descriptions, and purchase buttons.
+
+This consistency makes the store look more professional and helps customers understand how to interact with different pages.
+
+# 5. Customer Journey Reflection
+
+A customer visiting my Shopify storefront would begin on the homepage, where they would see the main **“Browse our latest products”** banner, Shop All button, featured products, and navigation menu. From the homepage, the customer could either click Shop All or select a specific collection such as Fresh Produce or Specialty Foods & Pantry. Once the customer enters a collection page, they can browse multiple related products and use filters or sorting options to help find an item. After selecting a product, the customer is taken to the product page where they can review the image, price, description, and purchase options. If the customer decides to purchase the item, they can select a quantity and choose Add to Cart or Buy It Now. This creates a simple customer journey from homepage awareness to product discovery and eventually toward purchase.
+
+# 6. CPP Farm Store Application Reflection
+
+CPP Farm Store should focus on simplicity, product organization, accurate information, and mobile-friendly design when developing its online storefront. Because the Farm Store sells several different types of products, including fresh produce, packaged foods, baked goods, gift items, and merchandise, products should be divided into clear categories so customers can quickly find what they need. Product pages should include high-quality images, accurate prices, useful descriptions, and current availability information. The homepage should also highlight featured products, seasonal items, special promotions, and important collections. Clear navigation and strong calls to action can help guide customers through the website. CPP Farm Store should also make sure the online shopping experience connects well with the physical store so customers can easily understand whether products are available for online ordering, pickup, or in-store shopping.
+
+# Conclusion
+
+Improving my Shopify storefront helped me understand how website design affects the overall customer experience. A retail website needs more than attractive product images. It also needs clear navigation, useful product information, organized collections, consistent design, and calls to action that guide customers toward the next step. The improvements I made created a more polished and customer-friendly storefront and demonstrated several strategies that CPP Farm Store could use to improve its own online presence.
+
+# Appendix
+
+## Shopify Store
+
+[View My Shopify Store](https://xfvtwe-es.myshopify.com)
+
+## GitHub Pages
+
+[View Published Assignment](PASTE-YOUR-GITHUB-PAGES-LINK-HERE)
+
+## GitHub Repository
+
+[View GitHub Repository](<https://github.com/kebachez/ITP-W07-Shopify-Store---Assignment-5---Storefront-Design-and-Customer-Experience.git>)
