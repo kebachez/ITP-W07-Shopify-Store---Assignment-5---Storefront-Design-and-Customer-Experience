@@ -160,7 +160,7 @@ Improving my Shopify storefront helped me understand how website design affects 
 
 ## GitHub Pages
 
-[View Published Assignment](PASTE-YOUR-GITHUB-PAGES-LINK-HERE)
+[View Published Assignment](<https://kebachez.github.io/ITP-W07-Shopify-Store---Assignment-5---Storefront-Design-and-Customer-Experience/>)
 
 ## GitHub Repository
 
